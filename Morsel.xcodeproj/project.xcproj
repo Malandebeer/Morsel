@@ -1,0 +1,79 @@
+{
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+    ],
+  },
+  "files": [
+    {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/Morsel.app", "id": "F03C928530C940A2008280BB", "type": "wrapper.application", "index": false },
+      ],
+    }, {
+      "kind": "folder",
+      "path": "Morsel",
+      "target-membership": [
+        "Morsel",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Morsel",
+          "exclusions": [
+            "Info.plist",
+            "Resources/Products.storekit",
+          ],
+        },
+      ],
+    },
+  ],
+  "targets": [
+    {
+      "name": "Morsel",
+      "id": "F03C928430C940A2008280BB",
+      "product": "Products/Morsel.app",
+      "product-type": "application",
+      "build-phases": [
+        "compile-sources",
+        "resources",
+        "frameworks",
+      ],
+      "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
+        "CODE_SIGN_ENTITLEMENTS": "Morsel/Morsel.entitlements",
+        "CODE_SIGN_STYLE": "Automatic",
+        "CURRENT_PROJECT_VERSION": "1",
+        "DEVELOPMENT_TEAM": "V9P69VXGY9",
+        "ENABLE_PREVIEWS": "YES",
+        "GCC_PREPROCESSOR_DEFINITIONS[config=Debug]": "DEBUG=1",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Morsel/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Morsel",
+        "INFOPLIST_KEY_NSCameraUsageDescription": "Morsel uses the camera to photograph meals for on-device nutrition estimates.",
+        "INFOPLIST_KEY_NSPhotoLibraryUsageDescription": "Morsel can import a meal photo to estimate nutrition on device.",
+        "INFOPLIST_KEY_UILaunchScreen_Generation": "YES",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait",
+        "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+        "MARKETING_VERSION": "1.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.watermelonweb.morsel",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG",
+        "SWIFT_EMIT_LOC_STRINGS": "YES",
+        "SWIFT_VERSION": "6.0",
+        "TARGETED_DEVICE_FAMILY": "1",
+      },
+    },
+  ],
+  "build-settings": {
+    "SDKROOT": "iphoneos",
+    "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator",
+  },
+}
