@@ -1,0 +1,41 @@
+{
+  "identifier" : "MorselProducts",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "5.00",
+      "familyShareable" : false,
+      "internalID" : "A1B2C3D4E5F60718",
+      "localizations" : [
+        {
+          "description" : "Unlock Morsel forever — on-device estimates, history, and sync.",
+          "displayName" : "Morsel Lifetime Unlock",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.watermelonweb.morsel.unlock",
+      "referenceName" : "Morsel Lifetime Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0000000000",
+    "_developerTeamID" : "V9P69VXGY9",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
